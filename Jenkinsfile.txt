@@ -9,9 +9,9 @@ pipeline {
             }
         }
 
-        stage('Build') {
-            steps {
-                echo 'Building project on branch'
+    stage('Build') {
+    steps {
+        echo 'This is development branch pipeline'
             }
         }
 
