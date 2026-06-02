@@ -1,0 +1,36 @@
+pipeline {
+    agent any
+
+    stages {
+
+        stage('Checkout') {
+            steps {
+                echo 'Code checkout completed'
+            }
+        }
+
+        stage('Build') {
+            steps {
+                echo 'Building project on branch'
+            }
+        }
+
+        stage('Test') {
+            steps {
+                echo 'Running test cases'
+            }
+        }
+
+        stage('Deploy') {
+            steps {
+                echo 'Deploying application'
+            }
+        }
+    }
+
+    post {
+        success {
+            echo 'Branch pipeline successful'
+        }
+    }
+}
